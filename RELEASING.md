@@ -52,7 +52,7 @@ python -m twine check dist/*
 
 Before each release:
 
-1. Update `version` in [pyproject.toml](/Users/diego/Downloads/mpl_inspector/pyproject.toml).
+1. Update `version` in [pyproject.toml](pyproject.toml).
 2. Commit the version change.
 3. Tag or create a GitHub Release with the same version, e.g. `v0.3.1`.
 4. Verify the publish workflow succeeds.
