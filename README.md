@@ -271,7 +271,7 @@ inspector = mpl_inspector.inspect(fig, registry=registry)
 
 ## Publishing
 
-Release automation is prepared for GitHub Actions + PyPI Trusted Publishing. See [RELEASING.md](/Users/diego/Downloads/mpl_inspector/RELEASING.md) for the exact steps.
+Release automation is prepared for GitHub Actions + PyPI Trusted Publishing. See [RELEASING.md](RELEASING.md) for the exact steps.
 
 ## Limitations
 
